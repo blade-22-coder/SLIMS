@@ -337,10 +337,10 @@ new Chart(roleActivityCtx, {
             label: 'Activities',
             data: <?php echo json_encode(array_values($role_activity)); ?>,
             backgroundColor: [
-                'rgba(100, 126, 234, 0.8)',
-                'rgba(100, 75, 162, 0.8)',
-                'rgba(200, 147, 251, 0.8)',
-                'rgba(200, 87, 108, 0.8)'
+                'rgba(102, 126, 234, 0.8)',
+                'rgba(118, 75, 162, 0.8)',
+                'rgba(240, 147, 251, 0.8)',
+                'rgba(245, 87, 108, 0.8)'
             ],
             borderWidth: 2
         }]
